@@ -1,0 +1,20 @@
+# Exemplo 1: Ciclo Euleriano (Todos os 10 vértices têm grau par)
+# Vértices: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+# O satélite pode começar em qualquer estrela (vértice) e retornar a ela, visitando cada conexão (aresta) exatamente uma vez.
+
+1 2
+2 3
+3 4
+4 5
+5 6
+6 7
+7 8
+8 9
+9 10
+10 1
+
+1 3
+3 5
+5 7
+7 9
+9 1
